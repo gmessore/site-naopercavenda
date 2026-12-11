@@ -1,0 +1,113 @@
+[
+ {
+  "slug": "como-fazer-o-cliente-voltar-a-comprar",
+  "estatico": true,
+  "tipo": "guia",
+  "data": "2026-12-07",
+  "ordem": 5,
+  "emoji": "📘",
+  "cor": "var(--soft)",
+  "h1": "Como fazer o cliente voltar a comprar",
+  "titulo": "Como fazer o cliente voltar a comprar: guia prático com WhatsApp",
+  "resumo": "Ciclo de recompra, base organizada e modelos de mensagem para o WhatsApp."
+ },
+ {
+  "slug": "caso-clinica-estetica-recorrencia",
+  "estatico": true,
+  "tipo": "caso",
+  "segmento": "Estética · serviço",
+  "data": "2026-12-07",
+  "ordem": 4,
+  "emoji": "💆",
+  "cor": "var(--soft)",
+  "h1": "Clínica de estética: o retorno da paciente marcado antes de ela esquecer",
+  "titulo": "Caso simulado: clínica de estética que lembra a paciente na hora do retorno",
+  "resumo": "Limpeza de pele a cada 30 dias e toxina a cada 4 meses: o painel mostra quem está no prazo e a mensagem sai com o nome da paciente.",
+  "destaque": "Saldo estimado: R$ 3.741/mês"
+ },
+ {
+  "slug": "caso-granola-artesanal-reposicao",
+  "estatico": true,
+  "tipo": "caso",
+  "segmento": "Alimentos · produto",
+  "data": "2026-12-07",
+  "ordem": 3,
+  "emoji": "🥣",
+  "cor": "var(--amber-soft)",
+  "h1": "Granola artesanal: a reposição oferecida antes do pote acabar",
+  "titulo": "Caso simulado: granola artesanal que oferece a reposição antes do pote acabar",
+  "resumo": "Pacote de 500 g dura uns 20 dias; o de 1 kg, 40. O lembrete automático chega quando o pote está no fim.",
+  "destaque": "Saldo estimado: R$ 606/mês"
+ },
+ {
+  "slug": "caso-pet-shop-banho-racao",
+  "estatico": true,
+  "tipo": "caso",
+  "segmento": "Pet shop · serviço e produto",
+  "data": "2026-12-07",
+  "ordem": 2,
+  "emoji": "🐾",
+  "cor": "var(--peach)",
+  "h1": "Pet shop: banho a cada 15 dias e ração antes de acabar, no mesmo painel",
+  "titulo": "Caso simulado: pet shop que lembra o banho e a ração no mesmo painel",
+  "resumo": "Serviço e produto juntos: o tutor recebe o lembrete do banho a cada 15 dias e o da ração quando o saco está no fim.",
+  "destaque": "Saldo estimado: R$ 3.354/mês"
+ },
+ {
+  "slug": "caso-barbearia-retorno-corte",
+  "estatico": true,
+  "tipo": "caso",
+  "segmento": "Barbearia · serviço",
+  "data": "2026-12-07",
+  "ordem": 1,
+  "emoji": "💈",
+  "cor": "var(--mint)",
+  "h1": "Barbearia: o cliente chamado de volta antes do corte crescer demais",
+  "titulo": "Caso simulado: barbearia que chama o cliente de volta a cada 3 semanas",
+  "resumo": "Corte a cada 21 dias, um barbeiro e uma planilha. Entre um cliente e outro, ele envia os lembretes do dia com um clique.",
+  "destaque": "Saldo estimado: R$ 891/mês"
+ },
+ {
+  "slug": "lembrete-retorno-clinica-estetica",
+  "tipo": "segmento",
+  "segmento": "Estética",
+  "data": "2026-12-11",
+  "emoji": "📅",
+  "cor": "var(--peach)",
+  "h1": "Lembrete de retorno para clínica de estética: quando mandar e o que escrever",
+  "titulo": "Lembrete de retorno na clínica de estética: quando enviar",
+  "descricao": "Quando mandar o lembrete de retorno da clínica de estética pelo WhatsApp, modelos de mensagem neutra e um roteiro simples para a recepção começar esta semana.",
+  "resumo": "Avise alguns dias antes do prazo que a profissional definiu, com mensagem curta, neutra e com o nome da paciente.",
+  "leitura_min": 6,
+  "palavras_chave": [
+   "lembrete de retorno clínica de estética",
+   "mensagem de retorno estética WhatsApp",
+   "como lembrar paciente do retorno",
+   "agenda clínica de estética",
+   "recorrência clínica de estética"
+  ],
+  "corpo_html": "<p class=\"lead\">O lembrete de retorno da clínica de estética funciona melhor quando chega alguns dias antes do prazo que a profissional definiu para aquele atendimento, não no dia e muito menos semanas depois. E o texto deve ser curto, com o nome da paciente, sem falar de resultado nem de promoção: só lembrar que está chegando a hora e oferecer um horário.</p>\n<p>Parece simples, e é. O que costuma dar errado não é a mensagem, é a rotina: ninguém na recepção sabe, todo dia, quem está chegando no prazo. A seguir, vamos ao quando, ao o que escrever e a como manter isso funcionando sem depender da memória de ninguém.</p>\n\n<h2>Por que a paciente não volta sozinha</h2>\n<p>Na maioria das vezes, ela não foi para a concorrência. Ela simplesmente esqueceu. A vida corre, o retorno que parecia tão claro na saída da clínica vira \"mês que vem eu vejo\", e o mês que vem passa.</p>\n<p>Quanto mais longo o intervalo entre um atendimento e outro, maior a chance de esquecer. Um retorno de algumas semanas ainda fica na cabeça. Um retorno de vários meses quase sempre precisa de um empurrão. É exatamente aí que a agenda fica com buracos que poderiam estar preenchidos por quem já é paciente da casa.</p>\n\n<h2>Quem define o prazo de retorno é a profissional</h2>\n<p>Antes de pensar em mensagem, a clínica precisa ter uma resposta para cada atendimento: depois de quantos dias faz sentido a paciente voltar? Essa resposta é da profissional responsável, que conhece o protocolo e a paciente. Nenhum sistema deveria \"adivinhar\" isso.</p>\n<p>No Não Perca Venda é assim que funciona: a dona da clínica informa o prazo de cada serviço uma vez, e o painel passa a calcular, a partir da data do último atendimento, quem está chegando no prazo. Se um serviço tiver prazos diferentes para casos diferentes, vale cadastrar como itens separados.</p>\n\n<h2>Quando mandar o lembrete</h2>\n<p>A regra prática é avisar com antecedência suficiente para a paciente conseguir encaixar na agenda dela e na sua. Avisar no próprio dia do prazo quase sempre é tarde: a agenda da semana já está montada.</p>\n<div class=\"scroll\"><table>\n<thead><tr><th>Intervalo definido pela profissional</th><th>Quando avisar</th><th>Por quê</th></tr></thead>\n<tbody>\n<tr><td>Até 30 dias</td><td>3 a 5 dias antes</td><td>Dá tempo de marcar na mesma semana ou na seguinte.</td></tr>\n<tr><td>De 1 a 3 meses</td><td>5 a 7 dias antes</td><td>A paciente costuma precisar olhar a própria agenda.</td></tr>\n<tr><td>Acima de 3 meses</td><td>7 a 10 dias antes</td><td>É o intervalo em que mais se esquece; vale avisar com folga.</td></tr>\n<tr><td>Paciente que não respondeu</td><td>Um segundo aviso, 5 a 7 dias depois</td><td>Só um. Depois disso, deixe para o próximo ciclo.</td></tr>\n</tbody></table></div>\n<p class=\"nota\">Esses intervalos são um ponto de partida. Ajuste ao ritmo da sua agenda: se ela costuma lotar com duas semanas de antecedência, avise antes.</p>\n<p>Outro detalhe que ajuda: mande em horário comercial, de preferência no começo da manhã ou logo depois do almoço, quando a recepção está disponível para responder na hora. Lembrete que recebe resposta e fica sem retorno da clínica por horas perde o efeito.</p>\n\n<h2>O que escrever: a mensagem neutra que funciona</h2>\n<p>Na área da saúde e da estética, a mensagem precisa ser discreta. Nada de citar resultado, nada de \"antes e depois\", nada de desconto em procedimento. Lembre também que o celular pode estar na mão de outra pessoa quando a mensagem chegar: quanto menos detalhe sobre o tratamento, melhor.</p>\n<p>Um modelo que cumpre tudo isso:</p>\n<div class=\"msg\">Oi, Fernanda! Aqui é a Júlia, da recepção do Studio Exemplo 😊 Pelo nosso registro, está chegando a data do seu retorno com a Dra. Ana. Quer que eu veja um horário para você na semana que vem? Se preferir não receber esses lembretes, é só responder SAIR.</div>\n<p>Repare no que ele tem:</p>\n<ul>\n<li><b>Nome da paciente e de quem escreve.</b> Mostra que é uma pessoa da clínica, não um robô genérico.</li>\n<li><b>\"Retorno\", sem nomear o procedimento.</b> A paciente sabe do que se trata; quem espiar a tela, não.</li>\n<li><b>Uma pergunta fácil de responder.</b> \"Quer que eu veja um horário?\" pede só um \"sim\".</li>\n<li><b>Saída clara.</b> Quem não quer receber, para de receber. Isso é respeito e também cuidado com a LGPD.</li>\n</ul>\n<p>Para quem não respondeu ao primeiro aviso, um segundo bem curto basta:</p>\n<div class=\"msg\">Oi, Fernanda, tudo bem? Só passando para lembrar do seu retorno com a Dra. Ana. Se quiser, já deixo um horário reservado. É só me dizer o melhor dia 😊</div>\n\n<h2>O que não escrever</h2>\n<ul>\n<li>Promessas de resultado ou comparação com outras clínicas.</li>\n<li>Promoção atrelada a procedimento (\"só esta semana\", \"pague 2 leve 3\").</li>\n<li>Detalhes do tratamento ou da queixa da paciente.</li>\n<li>Mais de dois lembretes para o mesmo retorno.</li>\n<li>Mensagem para quem pediu para sair.</li>\n</ul>\n<p>Se a clínica tem responsável técnico, vale mostrar os modelos para ele antes de começar. Os conselhos profissionais têm regras próprias de publicidade, e mensagem neutra é o caminho mais seguro.</p>\n\n<h2>Como organizar sem depender da memória da recepção</h2>\n<p>Você não precisa de nada sofisticado para começar. Precisa de quatro colunas, e provavelmente já tem todas no sistema de agenda ou numa planilha: <b>nome</b>, <b>WhatsApp</b>, <b>serviço</b> e <b>data do último atendimento</b>. Com isso e o prazo de cada serviço, dá para saber quem chamar em cada dia.</p>\n<p>O problema é fazer essa conta à mão todo dia. É aí que entra o Não Perca Venda: ele conecta a planilha (Excel ou Google) ou o sistema da clínica, usa os prazos que você definiu e mostra no painel a lista de quem chamar hoje, com a mensagem pronta e o nome de cada paciente. Depois, mostra quem respondeu e quem voltou.</p>\n<p>O envio pode ser de dois jeitos:</p>\n<ul>\n<li><b>Manual (R$ 99/mês):</b> a recepcionista abre a lista do dia e envia cada mensagem pelo WhatsApp da própria clínica, com um clique. Não há custo por mensagem, e a paciente recebe do número que já conhece.</li>\n<li><b>Automático (R$ 0,53 por disparo):</b> as mensagens saem sozinhas pela API oficial da Meta, sem ninguém precisar clicar.</li>\n</ul>\n<p>Para a maioria das clínicas pequenas, o Manual já resolve: são poucos minutos por dia. Se quiser ver um exemplo completo com números, montamos um <a href=\"caso-clinica-estetica-recorrencia.html\">caso simulado de clínica de estética</a> com a conta aberta. E na página para <a href=\"../para/clinicas-de-estetica.html\">clínicas de estética</a> você vê como o painel fica nesse segmento.</p>\n\n<h2>Um roteiro para começar esta semana</h2>\n<ol>\n<li>Liste os serviços que têm retorno e peça à profissional o prazo de cada um.</li>\n<li>Exporte do sistema de agenda nome, WhatsApp, serviço e data do último atendimento.</li>\n<li>Escolha quantos dias antes do prazo vai avisar (use a tabela acima como base).</li>\n<li>Deixe dois modelos prontos: o primeiro aviso e o segundo, curto.</li>\n<li>Defina um horário fixo do dia para a recepção enviar e responder.</li>\n<li>No fim do mês, olhe quem respondeu e quem voltou, e ajuste prazos e textos.</li>\n</ol>\n<p>Se quiser entender o tema de forma mais ampla, para qualquer tipo de negócio, o guia <a href=\"como-fazer-o-cliente-voltar-a-comprar.html\">como fazer o cliente voltar a comprar</a> explica o ciclo de recompra do começo.</p>",
+  "faq": [
+   {
+    "p": "Quantos dias antes do retorno devo mandar o lembrete?",
+    "r": "Depende do intervalo definido pela profissional. Para retornos de até 30 dias, 3 a 5 dias antes costuma bastar; para intervalos de vários meses, 7 a 10 dias antes, porque é quando a paciente mais esquece."
+   },
+   {
+    "p": "Posso citar o procedimento na mensagem?",
+    "r": "O mais seguro é não citar. Fale em 'retorno' ou 'próxima sessão', sem detalhes do tratamento, sem resultado e sem promoção. O celular pode estar com outra pessoa e os conselhos profissionais têm regras de publicidade."
+   },
+   {
+    "p": "O sistema calcula sozinho o prazo de retorno de cada procedimento?",
+    "r": "Não. No Não Perca Venda, quem define o prazo de cada serviço é a dona ou a profissional da clínica. O sistema usa esse prazo e a data do último atendimento para mostrar quem chamar em cada dia."
+   },
+   {
+    "p": "E se a paciente não quiser mais receber lembretes?",
+    "r": "Ela responde pedindo para sair e deixa de receber. O sistema usa só nome, telefone, serviço e data, como pede a LGPD."
+   },
+   {
+    "p": "Preciso de API oficial do WhatsApp para começar?",
+    "r": "Não. No plano Manual (R$ 99/mês) a recepção envia com um clique pelo WhatsApp da própria clínica, sem custo por mensagem. A API oficial da Meta é usada no plano Automático, a R$ 0,53 por disparo."
+   }
+  ]
+ }
+]
