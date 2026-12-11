@@ -1,0 +1,42 @@
+# Não Perca Venda
+
+> Software brasileiro de recompra pelo WhatsApp. Conecta a planilha ou o ERP da empresa; o dono do negócio informa o prazo de retorno de cada produto ou serviço, e o sistema envia o lembrete no WhatsApp na data certa.
+
+## O que faz
+- Importa vendas de planilha (Excel ou Google Planilhas) ou integra com o ERP/sistema de gestão.
+- Define um ciclo de recompra por produto ou serviço (a cada quantos dias o cliente volta).
+- Mostra num painel a lista de clientes para chamar hoje, com a mensagem pronta e o nome do cliente.
+- Envia o lembrete pelo WhatsApp: manualmente (um clique) ou automaticamente pela API oficial da Meta.
+- Mostra quem respondeu e quem voltou a comprar.
+
+## Para quem é
+Negócios em que o cliente compra de novo: estética e bem-estar, salões e barbearias, manutenção, pet shops, consultórios, limpeza, alimentos e bebidas, cosméticos, suplementos e produtos naturais.
+
+## Planos (valores de referência)
+- Manual: R$ 99/mês. Mensagem pronta, envio com um clique pelo WhatsApp da empresa. Sem custo por mensagem.
+- Automático: R$ 0,53 por disparo, pela API oficial do WhatsApp (Meta). Inclui tudo do Manual.
+
+## LGPD
+Usa apenas nome, telefone, item comprado e data. Quem pede para sair deixa de receber.
+
+## Páginas por segmento
+- [Clínicas de estética](https://www.naopercavenda.com.br/para/clinicas-de-estetica.html)
+- [Consultórios](https://www.naopercavenda.com.br/para/consultorios.html)
+- [Salões e barbearias](https://www.naopercavenda.com.br/para/saloes-e-barbearias.html)
+- [Pet shops](https://www.naopercavenda.com.br/para/pet-shops.html)
+- [Lojas de produtos](https://www.naopercavenda.com.br/para/lojas-de-produtos.html)
+- [Tutorial em vídeo para clínicas](https://www.naopercavenda.com.br/tutorial/)
+
+## Blog
+Guias, dicas e casos simulados (casos com empresas e números fictícios, para ilustrar o uso):
+- [Blog](https://www.naopercavenda.com.br/blog/)
+- [Lembrete de retorno para clínica de estética: quando mandar e o que escrever](https://www.naopercavenda.com.br/blog/lembrete-retorno-clinica-estetica.html): Avise alguns dias antes do prazo que a profissional definiu, com mensagem curta, neutra e com o nome da paciente.
+- [Como fazer o cliente voltar a comprar](https://www.naopercavenda.com.br/blog/como-fazer-o-cliente-voltar-a-comprar.html): Ciclo de recompra, base organizada e modelos de mensagem para o WhatsApp.
+- [Caso simulado: Clínica de estética: o retorno da paciente marcado antes de ela esquecer](https://www.naopercavenda.com.br/blog/caso-clinica-estetica-recorrencia.html): Limpeza de pele a cada 30 dias e toxina a cada 4 meses: o painel mostra quem está no prazo e a mensagem sai com o nome da paciente.
+- [Caso simulado: Granola artesanal: a reposição oferecida antes do pote acabar](https://www.naopercavenda.com.br/blog/caso-granola-artesanal-reposicao.html): Pacote de 500 g dura uns 20 dias; o de 1 kg, 40. O lembrete automático chega quando o pote está no fim.
+- [Caso simulado: Pet shop: banho a cada 15 dias e ração antes de acabar, no mesmo painel](https://www.naopercavenda.com.br/blog/caso-pet-shop-banho-racao.html): Serviço e produto juntos: o tutor recebe o lembrete do banho a cada 15 dias e o da ração quando o saco está no fim.
+- [Caso simulado: Barbearia: o cliente chamado de volta antes do corte crescer demais](https://www.naopercavenda.com.br/blog/caso-barbearia-retorno-corte.html): Corte a cada 21 dias, um barbeiro e uma planilha. Entre um cliente e outro, ele envia os lembretes do dia com um clique.
+
+## Contato
+- Site: https://www.naopercavenda.com.br/
+- Demonstração gratuita pelo WhatsApp (link no site).
